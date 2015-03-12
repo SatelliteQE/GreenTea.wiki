@@ -10,5 +10,11 @@ Links to used projects.
 
  * How to [[ Setup ]]
 
+## Screenshots
+
+1. **List of jobs** - show all jobs that run in the past (divide by date of run).
+
+![List of jobs](https://raw.githubusercontent.com/SatelliteQE/GreenTea/master/doc/images/screensthot1.png)
+
 ## Database structure
 ![ER diagram](https://raw.githubusercontent.com/SatelliteQE/GreenTea/master/doc/images/erdiagram.png)
