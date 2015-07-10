@@ -1,6 +1,6 @@
 # How to setup up Green Tea
 
-* [[Kerberos]]
+* How to setup [[Kerberos]]
 
 ## Beaker
 
