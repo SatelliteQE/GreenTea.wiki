@@ -1,3 +1,7 @@
+# How to setup up Green Tea
+
+* [[Kerberos]]
+
 ## Beaker
 
 At first you set values for Beaker. Create and modify file setting/production.py
