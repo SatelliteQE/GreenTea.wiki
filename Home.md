@@ -7,7 +7,7 @@ Links to used projects.
 1. [Beaker Project](https://github.com/beaker-project)
 
 ## Documentation
-
+ * How to [[ Start ]]
  * How to [[ Setup ]]
 
 ## Screenshots
