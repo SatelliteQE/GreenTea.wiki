@@ -10,6 +10,9 @@ Links to used projects.
  * How to [[ Start ]]
  * How to [[ Setup ]]
 
+## Quality Assurance
+ * How to start [[ Tests ]] project
+
 ## Screenshots
 
 1. **List of jobs** - show all jobs that run in the past (divide by date of run).
