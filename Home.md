@@ -9,6 +9,7 @@ Links to used projects.
 ## Documentation
  * How to [[ Start ]]
  * How to [[ Setup ]]
+ * Manage scripts [[ Commands ]]
 
 ## Quality Assurance
  * How to start [[ Tests ]] project
