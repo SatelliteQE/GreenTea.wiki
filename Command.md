@@ -1,0 +1,33 @@
+# Green Tea commands 
+
+Help is possible to show by following command:
+
+`python manage.py help <command>`
+
+## Beaker
+
+### Schedule
+
+`python manage.py beaker schedule --schedule-label <name_label>`
+
+### Reschedule
+
+`python manage.py beaker reschedule --reschedule-job <job_id>`
+
+### Cancel
+
+`python manage.py beaker cancel --cancel-job <job_id>`
+
+### Return to Beaker
+
+`python manage.py beaker return2beaker --return2beaker-recipe <recipe_id>`
+
+## Check beaker 
+This command checks all running jobs and update information about them from beaker server. Update running jobs from beaker can take some minutes.  Recommended value is about 10-20 minutes for period of run. 
+
+`python manage.py check_beaker`
+
+## Check tests repository
+Command parses git repository with tests and update information from Makefile [Beaker test metadata](https://beaker-project.org/docs/user-guide/task-metadata.html)
+
+`python manage.py checkrepo`
