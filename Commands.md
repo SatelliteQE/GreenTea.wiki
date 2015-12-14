@@ -4,9 +4,19 @@ Help is possible to show by following command:
 
 `python manage.py help <command>`
 
+## Pick up task
+This command picks up asynchronous tasks which were created in Green Tea.
+
+`python manage.py pickup`
+
 ## Beaker
 
 ### Schedule
+At first you display all schedules.
+
+`python manage.py beaker schedule --list`
+
+And you can run manually some schedule plan or you can wait for cron.
 
 `python manage.py beaker schedule --schedule-label <name_label>`
 
