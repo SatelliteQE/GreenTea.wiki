@@ -20,3 +20,21 @@ For asynchronous operation Green Tea needs to run cron.
 Following command check status of beaker jobs (automation tests)-
 
 `*/20 * * * *    greentea        python /data/Greantea/manage.py check --quiet --traceback`
+
+## Elasticsearch
+
+For searching in beaker logs, it can possible use service elasticsearch. The easy way is run docker
+
+```
+docker run -d --name elasticsearch.localhost -p 9200:9200 elasticsearch:2
+```
+
+and set correct address in project's settings.
+
+```
+ELASTICSEARCH = ("0.0.0.0", )
+```
+
+## Kibana 
+
+`docker run -d -p 5601:5601 --name kibana.localhost --link <elasticsearch>:<elasticsearch>  -e ELASTICSEARCH_URL=http://<elasticsearch>:9200 kibana:4`
