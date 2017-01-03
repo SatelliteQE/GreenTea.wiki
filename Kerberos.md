@@ -20,3 +20,11 @@ Steps: Add following rows to apache site configure file. For example /etc/httpd/
      Require valid-user
 </Location>
 ```
+
+
+In some case it needs to change uswgi configuration because small buffer size causes ISE500. 
+Raise value 4373 to 4873.
+
+```
+    <buffer-size>4873</buffer-size>
+```
