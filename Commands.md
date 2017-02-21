@@ -5,7 +5,7 @@ Help is possible to show by following command:
 `python manage.py help <command>`
 
 ## Pick up task
-This command picks up asynchronous tasks which were created in Green Tea.
+This command picks up asynchronous tasks which were created for Taskomatic in Green Tea. It is needed to have this script in cron or to have own script that call it every some minutes.
 
 `python manage.py pickup`
 
@@ -41,3 +41,8 @@ This command checks all running jobs and update information about them from beak
 Command parses git repository with tests and update information from Makefile [Beaker test metadata](https://beaker-project.org/docs/user-guide/task-metadata.html)
 
 `python manage.py checkrepo`
+
+## Check and download beaker logs
+The command download to log files from beaker to local and each log is indexed by elasticsearch. It is important to call if you want to use searching in log files on homepage.
+
+```python beaker checklogs```
