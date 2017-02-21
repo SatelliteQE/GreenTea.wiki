@@ -32,6 +32,11 @@ And you can run manually some schedule plan or you can wait for cron.
 
 `python manage.py beaker return2beaker --return2beaker-recipe <recipe_id>`
 
+### Check and download beaker logs ###
+The command download to log files from beaker to local and each log is indexed by elasticsearch. It is important to call if you want to use searching in log files on homepage.
+
+```python beaker checklogs```
+
 ## Check beaker 
 This command checks all running jobs and update information about them from beaker server. Update running jobs from beaker can take some minutes.  Recommended value is about 10-20 minutes for period of run. 
 
@@ -41,8 +46,3 @@ This command checks all running jobs and update information about them from beak
 Command parses git repository with tests and update information from Makefile [Beaker test metadata](https://beaker-project.org/docs/user-guide/task-metadata.html)
 
 `python manage.py checkrepo`
-
-## Check and download beaker logs
-The command download to log files from beaker to local and each log is indexed by elasticsearch. It is important to call if you want to use searching in log files on homepage.
-
-```python beaker checklogs```
