@@ -17,9 +17,18 @@ For asynchronous operation Green Tea needs to run cron.
 
 `*/1  * * * *    greentea        python  /data/Greantea/manage.py pickup --traceback`
 
-Following command check status of beaker jobs (automation tests)-
+Following command check status of beaker jobs (automation tests):
 
-`*/20 * * * *    greentea        python /data/Greantea/manage.py check --quiet --traceback`
+`*/20 * * * *    greentea        python /data/Greantea/manage.py check_beaker --quiet --traceback`
+
+Or it is possible to create record in taskperiod (greentea cron) in webui administration (page /admin/taskomatic/taskperiod/):
+
+```
+...
+Command: check_beaker
+Enable: True
+...
+```
 
 ## Elasticsearch
 
