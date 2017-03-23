@@ -46,3 +46,5 @@ This command checks all running jobs and update information about them from beak
 Command parses git repository with tests and update information from Makefile [Beaker test metadata](https://beaker-project.org/docs/user-guide/task-metadata.html)
 
 `python manage.py checkrepo`
+
+You have to set correct path for models **Git** in webUI administration _/admin/core/git/_.
