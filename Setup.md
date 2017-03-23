@@ -32,6 +32,8 @@ Enable: True
 
 ## Elasticsearch
 
+**Warning**: only version 2 (currently 2.4) of Elasticsearch is supported.
+
 For searching in beaker logs, it can possible use service elasticsearch. The easy way is run docker
 
 ```
