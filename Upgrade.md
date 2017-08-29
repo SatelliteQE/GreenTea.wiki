@@ -2,7 +2,9 @@ If you wanted update project to latest version you continue by following steps
 
 1. Upgrade project from repository
 
-```git fetch && git pull```
+```
+git fetch && git pull
+```
 
 2. Migrate database 
 
